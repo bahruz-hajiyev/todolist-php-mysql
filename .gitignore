@@ -1,0 +1,4 @@
+# Real database credentials must NEVER be pushed to GitHub
+config/db.php
+.DS_Store
+*.log
